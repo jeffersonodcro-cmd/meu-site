@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artigos | Núcleo de Estudos sobre Violência e Facções Criminosas</title>
+  <meta name="description" content="Artigos e textos de pesquisa sobre facções criminosas, dados estatísticos de violência e políticas públicas de segurança no Brasil.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">NEV</span>
+        <span class="brand-text">
+          <span class="brand-mark">Núcleo de Estudos em Violência</span>
+          <span class="brand-sub">Pesquisa &amp; Segurança Pública</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu ☰</button>
+      <div class="nav-search" id="siteNav">
+        <nav class="site-nav">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="artigos.html" aria-current="page">Artigos</a></li>
+            <li><a href="livros.html">Livros</a></li>
+            <li><a href="graficos.html">Dados &amp; Gráficos</a></li>
+          </ul>
+        </nav>
+        <form class="site-search" action="artigos.html" method="get" role="search">
+          <label for="searchInput" class="visually-hidden">Buscar artigos</label>
+          <input type="search" id="searchInput" name="q" placeholder="Buscar artigos...">
+          <button type="submit" aria-label="Buscar">🔍</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Artigos &amp; Notas de Pesquisa</h1>
+      <p>Textos, ensaios e notas técnicas produzidos a partir da pesquisa sobre facções criminosas,
+        crime organizado e violência. Publicações completas serão disponibilizadas progressivamente.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <div class="article-toolbar" role="group" aria-label="Filtrar artigos por categoria">
+          <button class="filter-pill is-active" data-filter="todos">Todos</button>
+          <button class="filter-pill" data-filter="faccoes">Facções</button>
+          <button class="filter-pill" data-filter="dados">Dados Estatísticos</button>
+          <button class="filter-pill" data-filter="politicas">Políticas Públicas</button>
+        </div>
+
+        <div class="article-grid" id="articleGrid">
+
+          <article class="article-card" data-category="faccoes">
+            <div class="article-media" data-category="faccoes"><span class="article-media-placeholder">F</span></div>
+            <div class="article-body">
+              <span class="article-tag tag-faccoes">Facções</span>
+              <h3><a href="#">A expansão territorial das facções criminosas nas periferias urbanas</a></h3>
+              <p class="article-meta">01 jul 2026 · 8 min de leitura</p>
+              <p class="article-excerpt">Uma análise dos mecanismos de disputa e ocupação territorial por
+                organizações criminosas em regiões metropolitanas, com base em dados de segurança pública
+                e trabalho de campo qualitativo.</p>
+              <div class="article-footer-row">
+                <span class="article-byline">Análise de Jefferson E. C. Silva</span>
+                <a class="read-more" href="#">Leia mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="faccoes">
+            <div class="article-media" data-category="faccoes"><span class="article-media-placeholder">F</span></div>
+            <div class="article-body">
+              <span class="article-tag tag-faccoes">Facções</span>
+              <h3><a href="#">Prisões e o fortalecimento de redes criminosas no Brasil</a></h3>
+              <p class="article-meta">18 jun 2026 · 9 min de leitura</p>
+              <p class="article-excerpt">Como o sistema prisional brasileiro, ao invés de neutralizar
+                organizações criminosas, tem historicamente funcionado como espaço de recrutamento
+                e consolidação de suas estruturas internas.</p>
+              <div class="article-footer-row">
+                <span class="article-byline">Análise de Jefferson E. C. Silva</span>
+                <a class="read-more" href="#">Leia mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="dados">
+            <div class="article-media" data-category="dados"><span class="article-media-placeholder">D</span></div>
+            <div class="article-body">
+              <span class="article-tag tag-dados">Dados Estatísticos</span>
+              <h3><a href="#">Como interpretar estatísticas de homicídio sem distorcer a realidade</a></h3>
+              <p class="article-meta">14 jun 2026 · 6 min de leitura</p>
+              <p class="article-excerpt">Discussão sobre armadilhas metodológicas comuns na leitura de
+                indicadores de violência letal e recomendações para uma análise mais rigorosa
+                dos dados oficiais.</p>
+              <div class="article-footer-row">
+                <span class="article-byline">Análise de Jefferson E. C. Silva</span>
+                <a class="read-more" href="#">Leia mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="dados">
+            <div class="article-media" data-category="dados"><span class="article-media-placeholder">D</span></div>
+            <div class="article-body">
+              <span class="article-tag tag-dados">Dados Estatísticos</span>
+              <h3><a href="#">O que os números oficiais não mostram sobre a violência armada</a></h3>
+              <p class="article-meta">30 mai 2026 · 7 min de leitura</p>
+              <p class="article-excerpt">Subnotificação, classificação divergente entre estados e
+                lacunas nos boletins oficiais: os limites das séries históricas de criminalidade
+                usadas para orientar políticas públicas.</p>
+              <div class="article-footer-row">
+                <span class="article-byline">Análise de Jefferson E. C. Silva</span>
+                <a class="read-more" href="#">Leia mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="politicas">
+            <div class="article-media" data-category="politicas"><span class="article-media-placeholder">P</span></div>
+            <div class="article-body">
+              <span class="article-tag tag-politicas">Políticas Públicas</span>
+              <h3><a href="#">Políticas de segurança pública e crime organizado: o que funciona?</a></h3>
+              <p class="article-meta">22 mai 2026 · 10 min de leitura</p>
+              <p class="article-excerpt">Revisão de evidências sobre a efetividade de diferentes
+                estratégias estatais de enfrentamento ao crime organizado em contextos comparados.</p>
+              <div class="article-footer-row">
+                <span class="article-byline">Análise de Jefferson E. C. Silva</span>
+                <a class="read-more" href="#">Leia mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="politicas">
+            <div class="article-media" data-category="politicas"><span class="article-media-placeholder">P</span></div>
+            <div class="article-body">
+              <span class="article-tag tag-politicas">Políticas Públicas</span>
+              <h3><a href="#">Policiamento comunitário: evidências e limites no contexto brasileiro</a></h3>
+              <p class="article-meta">05 mai 2026 · 7 min de leitura</p>
+              <p class="article-excerpt">Um balanço do que a literatura internacional e as experiências
+                estaduais indicam sobre a efetividade do policiamento de proximidade em territórios
+                sob influência de facções.</p>
+              <div class="article-footer-row">
+                <span class="article-byline">Análise de Jefferson E. C. Silva</span>
+                <a class="read-more" href="#">Leia mais →</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="no-results" id="noResults" hidden>Nenhum artigo encontrado para esta busca ou categoria.</p>
+
+        <p class="article-note">
+          Esta é uma listagem inicial de exemplo — imagens de destaque, resumos e datas são
+          placeholders. Novos artigos serão publicados regularmente à medida que a pesquisa avança.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <h4>Núcleo de Estudos em Violência</h4>
+        <p>Site institucional dedicado à pesquisa acadêmica sobre facções criminosas,
+          crime organizado e violência no Brasil. Conteúdo com fins educacionais e científicos.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="artigos.html">Artigos</a></li>
+          <li><a href="livros.html">Livros</a></li>
+          <li><a href="graficos.html">Dados &amp; Gráficos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="mailto:jefferson.odc.ro@gmail.com">jefferson.odc.ro@gmail.com</a></li>
+          <li><a href="#">Lattes / ORCID</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Núcleo de Estudos em Violência. Conteúdo para fins acadêmicos e informativos.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

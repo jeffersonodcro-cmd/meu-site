@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dados &amp; Gráficos | Núcleo de Estudos sobre Violência e Facções Criminosas</title>
+  <meta name="description" content="Visualizações e dados sobre indicadores de violência, homicídios e criminalidade no Brasil.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">NEV</span>
+        <span class="brand-text">
+          <span class="brand-mark">Núcleo de Estudos em Violência</span>
+          <span class="brand-sub">Pesquisa &amp; Segurança Pública</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu ☰</button>
+      <div class="nav-search" id="siteNav">
+        <nav class="site-nav">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="artigos.html">Artigos</a></li>
+            <li><a href="livros.html">Livros</a></li>
+            <li><a href="graficos.html" aria-current="page">Dados &amp; Gráficos</a></li>
+          </ul>
+        </nav>
+        <form class="site-search" action="artigos.html" method="get" role="search">
+          <label for="headerSearch" class="visually-hidden">Buscar artigos</label>
+          <input type="search" id="headerSearch" name="q" placeholder="Buscar artigos...">
+          <button type="submit" aria-label="Buscar">🔍</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Dados sobre Violência</h1>
+      <p>Visualizações construídas a partir de indicadores públicos de segurança para apoiar
+        a leitura das tendências de violência letal e criminalidade organizada no Brasil.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <p class="data-disclaimer">
+          <strong>Nota metodológica:</strong> os valores exibidos abaixo são dados de
+          demonstração (placeholder), usados apenas para estruturar o layout desta seção.
+          Antes da publicação, devem ser substituídos por séries oficiais — por exemplo,
+          do Fórum Brasileiro de Segurança Pública, do SINESP/MJSP ou de secretarias
+          estaduais de segurança — com as devidas citações de fonte.
+        </p>
+
+        <!-- Gráfico 1: tendência ao longo do tempo -->
+        <article class="chart-panel">
+          <div class="chart-panel-head">
+            <div>
+              <h3>Taxa de homicídios por 100 mil habitantes (2016–2025)</h3>
+              <p class="chart-desc">Evolução anual ilustrativa da taxa de homicídios em um estado hipotético, usada para demonstrar o componente de série temporal.</p>
+            </div>
+            <button class="chart-toggle" data-toggle-table="table-trend" aria-expanded="false">Ver como tabela</button>
+          </div>
+          <div class="chart-canvas-wrap">
+            <canvas id="chart-trend" role="img" aria-label="Gráfico de linha mostrando a evolução da taxa de homicídios por 100 mil habitantes entre 2016 e 2025"></canvas>
+          </div>
+          <div class="chart-table-wrap" id="table-trend" hidden>
+            <table class="chart-table">
+              <caption>Dados exibidos no gráfico de tendência de homicídios</caption>
+              <thead>
+                <tr><th>Ano</th><th>Taxa (por 100 mil hab.)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>2016</td><td>28.4</td></tr>
+                <tr><td>2017</td><td>27.1</td></tr>
+                <tr><td>2018</td><td>24.9</td></tr>
+                <tr><td>2019</td><td>21.3</td></tr>
+                <tr><td>2020</td><td>19.8</td></tr>
+                <tr><td>2021</td><td>20.6</td></tr>
+                <tr><td>2022</td><td>18.2</td></tr>
+                <tr><td>2023</td><td>16.7</td></tr>
+                <tr><td>2024</td><td>15.4</td></tr>
+                <tr><td>2025</td><td>14.1</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="chart-source">Fonte: dados ilustrativos. Substituir por fonte oficial antes da publicação.</p>
+        </article>
+
+        <!-- Gráfico 2: comparação por categoria -->
+        <article class="chart-panel">
+          <div class="chart-panel-head">
+            <div>
+              <h3>Ocorrências registradas por tipo de crime (2025)</h3>
+              <p class="chart-desc">Comparação ilustrativa entre categorias de ocorrência em um único ano, usada para demonstrar o componente de comparação de magnitude.</p>
+            </div>
+            <button class="chart-toggle" data-toggle-table="table-compare" aria-expanded="false">Ver como tabela</button>
+          </div>
+          <div class="chart-canvas-wrap">
+            <canvas id="chart-compare" role="img" aria-label="Gráfico de barras comparando o número de ocorrências por tipo de crime em 2025"></canvas>
+          </div>
+          <div class="chart-table-wrap" id="table-compare" hidden>
+            <table class="chart-table">
+              <caption>Dados exibidos no gráfico de comparação por tipo de crime</caption>
+              <thead>
+                <tr><th>Categoria</th><th>Ocorrências</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Roubo</td><td>4820</td></tr>
+                <tr><td>Homicídio doloso</td><td>612</td></tr>
+                <tr><td>Latrocínio</td><td>94</td></tr>
+                <tr><td>Tráfico de drogas</td><td>2310</td></tr>
+                <tr><td>Porte ilegal de arma</td><td>1187</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="chart-source">Fonte: dados ilustrativos. Substituir por fonte oficial antes da publicação.</p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <h4>Núcleo de Estudos em Violência</h4>
+        <p>Site institucional dedicado à pesquisa acadêmica sobre facções criminosas,
+          crime organizado e violência no Brasil. Conteúdo com fins educacionais e científicos.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="artigos.html">Artigos</a></li>
+          <li><a href="livros.html">Livros</a></li>
+          <li><a href="graficos.html">Dados &amp; Gráficos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="mailto:jefferson.odc.ro@gmail.com">jefferson.odc.ro@gmail.com</a></li>
+          <li><a href="#">Lattes / ORCID</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Núcleo de Estudos em Violência. Conteúdo para fins acadêmicos e informativos.
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
