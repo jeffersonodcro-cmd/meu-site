@@ -217,23 +217,23 @@ function getChartColors() {
   const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
   return prefersDark
     ? {
-        blue: '#3987e5',
-        blueFill: 'rgba(57, 135, 229, 0.18)',
+        blue: '#6094d9',
+        blueFill: 'rgba(96, 148, 217, 0.18)',
         aqua: '#199e70',
-        surface: '#1a1a19',
-        hairline: '#2c2c2a',
-        textPrimary: '#ffffff',
-        textSecondary: '#c3c2b7',
-        textMuted: '#898781'
+        surface: '#1b1a17',
+        hairline: '#332f28',
+        textPrimary: '#f5f3ee',
+        textSecondary: '#c9c6bd',
+        textMuted: '#918d84'
       }
     : {
-        blue: '#2a78d6',
-        blueFill: 'rgba(42, 120, 214, 0.14)',
+        blue: '#2f5fac',
+        blueFill: 'rgba(47, 95, 172, 0.14)',
         aqua: '#1baf7a',
-        surface: '#fcfcfb',
-        hairline: '#e1e0d9',
-        textPrimary: '#0b0b0b',
-        textSecondary: '#52514e',
-        textMuted: '#898781'
+        surface: '#ffffff',
+        hairline: '#e6e2d9',
+        textPrimary: '#161616',
+        textSecondary: '#3a3a3a',
+        textMuted: '#8a8a8a'
       };
 }

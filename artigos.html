@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Artigos | Núcleo de Estudos sobre Violência e Facções Criminosas</title>
   <meta name="description" content="Artigos e textos de pesquisa sobre facções criminosas, dados estatísticos de violência e políticas públicas de segurança no Brasil.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,10 +15,15 @@
   <header class="site-header">
     <div class="container">
       <a href="index.html" class="brand">
-        <span class="brand-icon">NEV</span>
+        <svg class="brand-icon" viewBox="0 0 120 128" role="img" aria-label="Logo NEV">
+          <path d="M60 4 L66 16 L60 20 L54 16 Z" fill="#b3282d"/>
+          <circle cx="60" cy="66" r="52" fill="none" stroke="#c9a24b" stroke-width="1.5"/>
+          <circle cx="60" cy="66" r="45" fill="none" stroke="#3a3f46" stroke-width="1"/>
+          <text x="60" y="86" text-anchor="middle" font-family="Newsreader,serif" font-weight="700" font-size="58" fill="#faf7f0">N</text>
+        </svg>
         <span class="brand-text">
-          <span class="brand-mark">Núcleo de Estudos em Violência</span>
-          <span class="brand-sub">Pesquisa &amp; Segurança Pública</span>
+          <span class="brand-mark">NEV</span>
+          <span class="brand-sub">Núcleo de Estudos em Violência</span>
         </span>
       </a>
       <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu ☰</button>
@@ -38,10 +46,19 @@
   </header>
 
   <section class="page-hero">
-    <div class="container">
-      <h1>Artigos &amp; Notas de Pesquisa</h1>
-      <p>Textos, ensaios e notas técnicas produzidos a partir da pesquisa sobre facções criminosas,
-        crime organizado e violência. Publicações completas serão disponibilizadas progressivamente.</p>
+    <div class="container page-hero-row">
+      <div>
+        <span class="page-hero-eyebrow">Acervo</span>
+        <h1>Artigos &amp; Notas de Pesquisa</h1>
+        <p>Textos, ensaios e notas técnicas produzidos a partir da pesquisa sobre facções criminosas,
+          crime organizado e violência. Publicações completas serão disponibilizadas progressivamente.</p>
+      </div>
+      <div class="article-toolbar" role="group" aria-label="Filtrar artigos por categoria">
+        <button class="filter-pill is-active" data-filter="todos">Todos</button>
+        <button class="filter-pill" data-filter="faccoes">Facções</button>
+        <button class="filter-pill" data-filter="dados">Dados Estatísticos</button>
+        <button class="filter-pill" data-filter="politicas">Políticas Públicas</button>
+      </div>
     </div>
   </section>
 
@@ -49,16 +66,9 @@
     <section class="section">
       <div class="container">
 
-        <div class="article-toolbar" role="group" aria-label="Filtrar artigos por categoria">
-          <button class="filter-pill is-active" data-filter="todos">Todos</button>
-          <button class="filter-pill" data-filter="faccoes">Facções</button>
-          <button class="filter-pill" data-filter="dados">Dados Estatísticos</button>
-          <button class="filter-pill" data-filter="politicas">Políticas Públicas</button>
-        </div>
-
         <div class="article-grid" id="articleGrid">
 
-          <article class="article-card" data-category="faccoes">
+          <article class="article-card article-card--featured" data-category="faccoes">
             <div class="article-media" data-category="faccoes"><span class="article-media-placeholder">F</span></div>
             <div class="article-body">
               <span class="article-tag tag-faccoes">Facções</span>
@@ -157,9 +167,17 @@
 
         <p class="no-results" id="noResults" hidden>Nenhum artigo encontrado para esta busca ou categoria.</p>
 
+        <nav class="pagination" aria-label="Paginação de artigos">
+          <span class="is-current" aria-current="page">1</span>
+          <a href="#">2</a>
+          <a href="#">3</a>
+          <a href="#">Próxima →</a>
+        </nav>
+
         <p class="article-note">
-          Esta é uma listagem inicial de exemplo — imagens de destaque, resumos e datas são
-          placeholders. Novos artigos serão publicados regularmente à medida que a pesquisa avança.
+          Esta é uma listagem inicial de exemplo — imagens de destaque, resumos, datas e a
+          paginação acima são placeholders. Novos artigos serão publicados regularmente à
+          medida que a pesquisa avança.
         </p>
       </div>
     </section>

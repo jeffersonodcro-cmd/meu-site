@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Início | Núcleo de Estudos sobre Violência e Facções Criminosas</title>
   <meta name="description" content="Site institucional de pesquisa acadêmica sobre facções criminosas, criminalidade organizada e violência no Brasil.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,10 +15,15 @@
   <header class="site-header">
     <div class="container">
       <a href="index.html" class="brand">
-        <span class="brand-icon">NEV</span>
+        <svg class="brand-icon" viewBox="0 0 120 128" role="img" aria-label="Logo NEV">
+          <path d="M60 4 L66 16 L60 20 L54 16 Z" fill="#b3282d"/>
+          <circle cx="60" cy="66" r="52" fill="none" stroke="#c9a24b" stroke-width="1.5"/>
+          <circle cx="60" cy="66" r="45" fill="none" stroke="#3a3f46" stroke-width="1"/>
+          <text x="60" y="86" text-anchor="middle" font-family="Newsreader,serif" font-weight="700" font-size="58" fill="#faf7f0">N</text>
+        </svg>
         <span class="brand-text">
-          <span class="brand-mark">Núcleo de Estudos em Violência</span>
-          <span class="brand-sub">Pesquisa &amp; Segurança Pública</span>
+          <span class="brand-mark">NEV</span>
+          <span class="brand-sub">Núcleo de Estudos em Violência</span>
         </span>
       </a>
       <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu ☰</button>
@@ -39,11 +47,8 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero-portrait">
-        <img src="imagens/jefferson-foto.jpeg" alt="Jefferson Emanoel Cassiano Silva">
-      </div>
-      <div>
-        <span class="hero-eyebrow">Pesquisa Acadêmica em Segurança Pública</span>
+      <div class="hero-content">
+        <span class="hero-eyebrow">Pesquisa · Segurança Pública · Amazônia</span>
         <h1>Jefferson Emanoel Cassiano Silva</h1>
         <p class="role">Mestrando em Direitos Humanos e Desenvolvimento da Justiça — Universidade Federal de Rondônia · Linha de Pesquisa: Segurança e Defesa da Amazônia</p>
         <p class="lede">
@@ -54,8 +59,25 @@
         </p>
         <div class="hero-actions">
           <a href="artigos.html" class="btn btn-primary">Ler os artigos</a>
-          <a href="graficos.html" class="btn btn-secondary">Ver dados e gráficos</a>
+          <a href="graficos.html" class="btn btn-secondary">Ver dados e gráficos →</a>
         </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-value">6</div>
+            <div class="hero-stat-label">Artigos publicados</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">3</div>
+            <div class="hero-stat-label">Linhas de pesquisa</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">2016–2025</div>
+            <div class="hero-stat-label">Período de dados analisados</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-portrait">
+        <img src="imagens/jefferson-foto.jpeg" alt="Jefferson Emanoel Cassiano Silva">
       </div>
     </div>
   </section>
@@ -99,21 +121,66 @@
 
     <section class="section">
       <div class="container">
-        <div class="section-heading">
-          <span class="eyebrow">Trajetória</span>
-          <h2>Sobre o pesquisador</h2>
-          <p>
-            Jefferson Emanoel Cassiano Silva é Bacharel em Direito, Pós-graduado em Gestão
-            da Segurança Pública e Mestrando em Direitos Humanos e Desenvolvimento da Justiça,
-            com pesquisa vinculada à linha de Segurança e Defesa da Amazônia, na Universidade
-            Federal de Rondônia. Dedica-se ao estudo de facções criminosas e da violência
-            no Brasil, com foco em produzir conhecimento técnico que subsidie políticas
-            públicas, pesquisas acadêmicas e o debate qualificado sobre segurança pública.
-          </p>
-          <p>
-            Contato para entrevistas, colaborações acadêmicas ou solicitações de dados:
-            <a href="mailto:jefferson.odc.ro@gmail.com">jefferson.odc.ro@gmail.com</a>
-          </p>
+        <div class="section-heading-row">
+          <h2>Pesquisas recentes</h2>
+          <a href="artigos.html" class="section-link">Ver todos os artigos →</a>
+        </div>
+        <div class="article-grid">
+          <article class="article-card">
+            <div class="article-media" data-category="faccoes"><span class="article-media-placeholder">F</span></div>
+            <div class="article-body">
+              <span class="article-tag tag-faccoes">Facções</span>
+              <h3><a href="artigos.html">A expansão territorial das facções criminosas nas periferias urbanas</a></h3>
+              <p class="article-excerpt">Uma análise dos mecanismos de disputa e ocupação territorial por
+                organizações criminosas em regiões metropolitanas.</p>
+              <a class="read-more" href="artigos.html">Ler artigo →</a>
+            </div>
+          </article>
+          <article class="article-card">
+            <div class="article-media" data-category="politicas"><span class="article-media-placeholder">P</span></div>
+            <div class="article-body">
+              <span class="article-tag tag-politicas">Políticas Públicas</span>
+              <h3><a href="artigos.html">Políticas de segurança pública e crime organizado: o que funciona?</a></h3>
+              <p class="article-excerpt">Revisão de evidências sobre a efetividade de diferentes
+                estratégias estatais de enfrentamento ao crime organizado.</p>
+              <a class="read-more" href="artigos.html">Ler artigo →</a>
+            </div>
+          </article>
+          <article class="article-card">
+            <div class="article-media" data-category="dados"><span class="article-media-placeholder">D</span></div>
+            <div class="article-body">
+              <span class="article-tag tag-dados">Dados Estatísticos</span>
+              <h3><a href="artigos.html">Como interpretar estatísticas de homicídio sem distorcer a realidade</a></h3>
+              <p class="article-excerpt">Armadilhas metodológicas comuns na leitura de indicadores
+                de violência letal e recomendações para uma análise mais rigorosa.</p>
+              <a class="read-more" href="artigos.html">Ler artigo →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="bio-grid">
+          <div>
+            <span class="eyebrow">O Pesquisador</span>
+            <h2>Jefferson Emanoel Cassiano Silva</h2>
+          </div>
+          <div class="bio-text">
+            <p>
+              Bacharel em Direito, Pós-graduado em Gestão da Segurança Pública e Mestrando em
+              Direitos Humanos e Desenvolvimento da Justiça, com pesquisa vinculada à linha de
+              Segurança e Defesa da Amazônia, na Universidade Federal de Rondônia. Dedica-se ao
+              estudo de facções criminosas e da violência no Brasil, com foco em produzir
+              conhecimento técnico que subsidie políticas públicas, pesquisas acadêmicas e o
+              debate qualificado sobre segurança pública.
+            </p>
+            <p>
+              Contato para entrevistas, colaborações acadêmicas ou solicitações de dados:
+              <a href="mailto:jefferson.odc.ro@gmail.com">jefferson.odc.ro@gmail.com</a>
+            </p>
+          </div>
         </div>
       </div>
     </section>
